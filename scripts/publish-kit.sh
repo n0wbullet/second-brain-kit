@@ -179,7 +179,7 @@ if staged:
     subprocess.run(["git", "-C", engine_path, "commit", "-m", c_msg], check=True)
 
 if do_push and origin_url:
-    subprocess.run(["git", "-C", engine_path, "push"], check=True)
+    subprocess.run(["git", "-C", engine_path, "push", "-u", "origin", "HEAD"], check=True)
     print(f"Pushed second-brain-kit v{cur_ver} to origin.")
 elif do_push:
     sys.stderr.write(f"WARNING: No git remote 'origin' configured yet on {engine_path}. Commit saved locally.\n")

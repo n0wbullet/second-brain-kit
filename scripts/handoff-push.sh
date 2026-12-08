@@ -69,7 +69,10 @@ git -C "$VAULT_PATH" commit -m "handoff($MACHINE_NAME/$AGENT): $SUMMARY"
 
 ORIGIN_URL=$(git -C "$VAULT_PATH" remote get-url origin 2>/dev/null || true)
 if [ -n "$ORIGIN_URL" ]; then
-  git -C "$VAULT_PATH" push
+  if git -C "$VAULT_PATH" ls-remote --heads origin main 2>/dev/null | grep -q "refs/heads/main"; then
+    git -C "$VAULT_PATH" pull --rebase --autostash origin main
+  fi
+  git -C "$VAULT_PATH" push -u origin HEAD
   echo "Vault committed and pushed cleanly to origin."
 else
   echo "Vault committed locally (no git remote 'origin' configured yet)."

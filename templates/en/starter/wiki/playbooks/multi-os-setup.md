@@ -20,12 +20,12 @@
 2. Clone `second-brain-kit` and run `install` pointing to that Vault:
    - **macOS / Linux:**
      ```sh
-     git clone https://github.com/<your-username>/second-brain-kit.git ~/second-brain-kit
+     git clone https://github.com/n0wbullet/second-brain-kit.git ~/second-brain-kit
      sh ~/second-brain-kit/install.sh --vault-path ~/second-brain --yes
      ```
    - **Windows (PowerShell):**
      ```powershell
-     git clone https://github.com/<your-username>/second-brain-kit.git $HOME\second-brain-kit
+     git clone https://github.com/n0wbullet/second-brain-kit.git $HOME\second-brain-kit
      powershell -ExecutionPolicy Bypass -File $HOME\second-brain-kit\install.ps1 -VaultPath "D:\second-brain" -Yes
      ```
 3. The installer detects `.second-brain.json` inside your Vault and **inherits all your custom settings automatically** (along with `_custom/skills/` and `my-style.md`).

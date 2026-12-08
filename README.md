@@ -25,7 +25,7 @@ Start with an opinionated, battle-tested workflow (Karpathy's **LLM Wiki** + **M
 
 Paste this prompt directly into your AI assistant:
 
-> Clone `https://github.com/<your-username>/second-brain-kit.git` to `~/second-brain-kit`, read `INSTALL_FOR_AGENTS.md`, ask me if I want the defaults or custom options, and install my Second Brain.
+> Clone `https://github.com/n0wbullet/second-brain-kit.git` to `~/second-brain-kit`, read `INSTALL_FOR_AGENTS.md`, ask me if I want the defaults or custom options, and install my Second Brain.
 
 ---
 
@@ -33,13 +33,13 @@ Paste this prompt directly into your AI assistant:
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/<your-username>/second-brain-kit.git $HOME\second-brain-kit
+git clone https://github.com/n0wbullet/second-brain-kit.git $HOME\second-brain-kit
 powershell -ExecutionPolicy Bypass -File $HOME\second-brain-kit\install.ps1
 ```
 
 **macOS / Linux:**
 ```sh
-git clone https://github.com/<your-username>/second-brain-kit.git ~/second-brain-kit
+git clone https://github.com/n0wbullet/second-brain-kit.git ~/second-brain-kit
 sh ~/second-brain-kit/install.sh
 ```
 
@@ -114,7 +114,7 @@ All core skills are automatically discovered by Antigravity, Claude Code, and Co
 ## Updating & Maintainer Mode
 
 - **Check & Update:** `session-start` checks for upstream `second-brain-kit` updates at most once every 24 hours and notifies you on the 0-token banner. Run `update.ps1` / `update.sh` (or say `"update kit"`) anytime.
-- **For Creators / Fork Maintainers (`--maintainer`):** Installing with `-Maintainer` / `--maintainer` enables the `brain-evolve` skill so you can evolve `skills/` and `templates/` as you use your own Second Brain daily, test locally with `-LocalOnly`, and run `scripts/publish-kit` (`"publish kit"`) to automatically rewrite `<your-username>` from `git remote origin`, scan for any secret or personal machine leak, bump `VERSION`, and push cleanly to GitHub.
+- **For Creators / Fork Maintainers (`--maintainer`):** Installing with `-Maintainer` / `--maintainer` enables the `brain-evolve` skill so you can evolve `skills/` and `templates/` as you use your own Second Brain daily, test locally with `-LocalOnly`, and run `scripts/publish-kit` (`"publish kit"`) to automatically rewrite `n0wbullet` from `git remote origin`, scan for any secret or personal machine leak, bump `VERSION`, and push cleanly to GitHub.
 
 ---
 

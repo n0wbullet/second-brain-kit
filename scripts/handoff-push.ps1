@@ -108,7 +108,15 @@ if ($LASTEXITCODE -ne 0) {
 
 $originUrl = (Invoke-GitQuiet -GitArgs @("-C", $VaultPath, "remote", "get-url", "origin")) -join ""
 if (-not [string]::IsNullOrWhiteSpace($originUrl)) {
-    & git -C $VaultPath push
+    $hasRemoteMain = (Invoke-GitQuiet -GitArgs @("-C", $VaultPath, "ls-remote", "--heads", "origin", "main")) -join ""
+    if (-not [string]::IsNullOrWhiteSpace($hasRemoteMain)) {
+        & git -C $VaultPath pull --rebase --autostash origin main
+        if ($LASTEXITCODE -ne 0) {
+            Write-Warning "Committed locally, but git pull --rebase failed."
+            exit $LASTEXITCODE
+        }
+    }
+    & git -C $VaultPath push -u origin HEAD
     if ($LASTEXITCODE -ne 0) {
         Write-Warning "Committed locally, but git push failed. Check network or PAT."
         exit $LASTEXITCODE

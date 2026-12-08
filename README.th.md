@@ -25,7 +25,7 @@
 
 ก๊อปข้อความนี้ไปวางในแชท AI ของคุณได้เลย:
 
-> ช่วย clone `https://github.com/<your-username>/second-brain-kit.git` มาไว้ที่ `~/second-brain-kit` แล้วอ่านไฟล์ `INSTALL_FOR_AGENTS.md` จากนั้นถามว่าฉันอยากใช้ค่าตั้งต้นหรือปรับแต่งเอง แล้วติดตั้ง Second Brain ให้ที
+> ช่วย clone `https://github.com/n0wbullet/second-brain-kit.git` มาไว้ที่ `~/second-brain-kit` แล้วอ่านไฟล์ `INSTALL_FOR_AGENTS.md` จากนั้นถามว่าฉันอยากใช้ค่าตั้งต้นหรือปรับแต่งเอง แล้วติดตั้ง Second Brain ให้ที
 
 ---
 
@@ -33,13 +33,13 @@
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/<your-username>/second-brain-kit.git $HOME\second-brain-kit
+git clone https://github.com/n0wbullet/second-brain-kit.git $HOME\second-brain-kit
 powershell -ExecutionPolicy Bypass -File $HOME\second-brain-kit\install.ps1
 ```
 
 **macOS / Linux:**
 ```sh
-git clone https://github.com/<your-username>/second-brain-kit.git ~/second-brain-kit
+git clone https://github.com/n0wbullet/second-brain-kit.git ~/second-brain-kit
 sh ~/second-brain-kit/install.sh
 ```
 
@@ -91,7 +91,7 @@ sh ~/second-brain-kit/install.sh --yes
 
 - เปิดโหมดผู้พัฒนาด้วย `-Maintainer` / `--maintainer` เพื่อปลดล็อก Skill **`brain-evolve`**:
   - สั่ง `"evolve kit"` / `"อัปเกรด kit"` เพื่อปรับปรุง Skills หรือ Templates (ทั้งไทยและอังกฤษ) และซิงค์ทดสอบในเครื่องทันทีด้วย `-LocalOnly`
-  - สั่ง `"publish kit"` / `"ปล่อยอัปเดต"` เมื่อพร้อมปล่อยเวอร์ชันใหม่: ระบบจะดึงชื่อ GitHub จริงจาก `git remote origin` มาแทน `<your-username>` อัตโนมัติ, สแกนกันข้อมูลส่วนตัว/รหัสลับหลุด, อัปเดต `VERSION` และ Push ขึ้น Public GitHub
+  - สั่ง `"publish kit"` / `"ปล่อยอัปเดต"` เมื่อพร้อมปล่อยเวอร์ชันใหม่: ระบบจะดึงชื่อ GitHub จริงจาก `git remote origin` มาแทน `n0wbullet` อัตโนมัติ, สแกนกันข้อมูลส่วนตัว/รหัสลับหลุด, อัปเดต `VERSION` และ Push ขึ้น Public GitHub
 
 ---
 

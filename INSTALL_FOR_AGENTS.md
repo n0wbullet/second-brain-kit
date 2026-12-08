@@ -12,7 +12,7 @@ If not cloned yet, clone it to a permanent local engine directory (never inside 
 - **macOS / Linux:** `~/second-brain-kit`
 
 ```bash
-git clone https://github.com/<your-username>/second-brain-kit.git ~/second-brain-kit
+git clone https://github.com/n0wbullet/second-brain-kit.git ~/second-brain-kit
 ```
 
 ---

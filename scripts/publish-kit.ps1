@@ -192,7 +192,10 @@ if ($staged) {
 }
 
 if ($Push -and -not [string]::IsNullOrWhiteSpace($OriginUrl)) {
-    & git -C $EnginePath push
+    & git -C $EnginePath push -u origin HEAD
+    if ($LASTEXITCODE -ne 0) {
+        throw "git push failed on $EnginePath (check repository existence or PAT permissions)."
+    }
     Write-Output "Pushed second-brain-kit v$CurrentVer to origin."
 } elseif ($Push) {
     Write-Warning "No git remote 'origin' configured yet on $EnginePath. Commit saved locally."

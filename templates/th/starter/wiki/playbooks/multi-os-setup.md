@@ -20,12 +20,12 @@
 2. Clone ตัวเครื่องมือ `second-brain-kit` แล้วรัน `install`:
    - **macOS / Linux:**
      ```sh
-     git clone https://github.com/<your-username>/second-brain-kit.git ~/second-brain-kit
+     git clone https://github.com/n0wbullet/second-brain-kit.git ~/second-brain-kit
      sh ~/second-brain-kit/install.sh --vault-path ~/second-brain --yes
      ```
    - **Windows (PowerShell):**
      ```powershell
-     git clone https://github.com/<your-username>/second-brain-kit.git $HOME\second-brain-kit
+     git clone https://github.com/n0wbullet/second-brain-kit.git $HOME\second-brain-kit
      powershell -ExecutionPolicy Bypass -File $HOME\second-brain-kit\install.ps1 -VaultPath "D:\second-brain" -Yes
      ```
 3. ตัวติดตั้งจะอ่าน `.second-brain.json` จาก Vault ของคุณมา **สืบทอดการตั้งค่าทั้งหมดให้อัตโนมัติ** (รวมถึง `_custom/skills/` และ `my-style.md`)
