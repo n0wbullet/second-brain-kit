@@ -2,6 +2,13 @@
 
 All notable changes to `second-brain-kit` are documented in this file.
 
+## [0.1.1] - 2026-12-08
+
+### Added
+- **Cross-Machine `Folder Aliases`:** Added `Folder Aliases: <machine>: <folder-name>` support in project templates, `AGENTS.md`, `brain-resume`, `brain-handoff`, and `brain-switch` so the same project can live under different folder names on different machines without requiring Git/GitHub on every project.
+- **Ask-to-Link Matching:** When encountering an unrecognized workspace folder while existing projects exist in `00-Dashboard.md`, `brain-resume` and `brain-handoff` now ask whether to link the folder to an existing project or create a new one, preventing duplicate project files.
+- **Non-Git Project Support:** `codeGitGuard` now skips cleanly when a project folder has no `.git` repository.
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

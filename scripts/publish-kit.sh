@@ -65,7 +65,7 @@ if os.path.isfile(gcfg_path):
                 for fn in os.listdir(proj_dir):
                     if fn.endswith(".md") and fn != "_template.md":
                         stem = fn[:-3]
-                        if len(stem) >= 3:
+                        if len(stem) >= 3 and stem not in ("second-brain", "second-brain-kit"):
                             leak_terms.append(stem)
     except Exception:
         pass

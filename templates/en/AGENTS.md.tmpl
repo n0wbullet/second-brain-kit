@@ -21,6 +21,11 @@
 - **Custom Layer (`_custom/`):**
   - `_custom/skills/`: User-owned custom skills (never overwritten by kit updates).
 
+## 2.1 Cross-Machine Project Matching (Folder Aliases)
+- Different machines may hold different subsets of projects, and the same project may live under different folder names on each machine (without requiring Git/GitHub on every project).
+- Use the **`Folder Aliases:`** line in `active/projects/<project>.md` (format: `<machineName>: <folder-name>, ...`, e.g., `pc-home: shop-backend, macbook: api-v2`) to bind differently named folders to a single canonical project note.
+- When working in an unrecognized folder and existing projects already exist in `00-Dashboard.md`, **never blindly create a duplicate project file** — list existing projects and ask the user whether to link this folder as a new alias or create a new project.
+
 ## 3. Note Style & Tone
 - {{NOTE_TONE_RULE}}
 - Use clean standard Markdown + Obsidian `[[wikilinks]]` so notes render well on both desktop and mobile.

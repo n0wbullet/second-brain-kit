@@ -58,7 +58,7 @@ if (Test-Path -LiteralPath $GlobalConfigPath) {
             $projDir = Join-Path $vp "active\projects"
             if (Test-Path -LiteralPath $projDir) {
                 foreach ($pf in (Get-ChildItem -LiteralPath $projDir -Filter "*.md")) {
-                    if ($pf.BaseName -ne "_template" -and $pf.BaseName.Length -ge 3) {
+                    if ($pf.BaseName -ne "_template" -and $pf.BaseName -notin @("second-brain", "second-brain-kit") -and $pf.BaseName.Length -ge 3) {
                         $LeakTerms += $pf.BaseName
                     }
                 }
