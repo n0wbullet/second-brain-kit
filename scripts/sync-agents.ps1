@@ -28,9 +28,15 @@ function Read-Utf8Text {
 function Copy-DirClean {
     param([string]$Src, [string]$Dst)
     if (Test-Path -LiteralPath $Dst) {
-        Remove-Item -LiteralPath $Dst -Recurse -Force
+        try {
+            Remove-Item -LiteralPath $Dst -Recurse -Force -ErrorAction Stop
+        } catch {
+            Get-ChildItem -LiteralPath $Dst -Force -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
+        }
     }
-    New-Item -ItemType Directory -Path $Dst -Force | Out-Null
+    if (-not (Test-Path -LiteralPath $Dst)) {
+        New-Item -ItemType Directory -Path $Dst -Force | Out-Null
+    }
     Copy-Item -Path (Join-Path $Src "*") -Destination $Dst -Recurse -Force
 }
 
