@@ -1,0 +1,10 @@
+_local/*
+!_local/README.md
+_fit/
+.obsidian/workspace*.json
+.obsidian/cache
+.DS_Store
+Thumbs.db
+*.db
+*.sqlite*
+*.tmp

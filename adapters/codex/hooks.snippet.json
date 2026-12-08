@@ -1,0 +1,14 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "startup|resume",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "<SESSION_START_COMMAND>",
+          "onFailure": "warn"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Second Brain Agent Operating Rules (TH)
+
+> Kit Version: `{{KIT_VERSION}}` | Profile: `{{PROFILE}}` | Startup Mode: `{{STARTUP_MODE}}`
+
+## 1. กฎลำดับความสำคัญสูงสุด (Layered Override Rule)
+1. **อ่านไฟล์ `wiki/preferences/my-style.md` เสมอ** เมื่อโหลดหรืออัปเดตสมอง
+2. หากกฎหรือรูปแบบใน `wiki/preferences/my-style.md` ขัดแย้งกับไฟล์ `AGENTS.md` นี้ **ให้ยึด `wiki/preferences/my-style.md` ของเจ้าของสมองเป็นหลักสูงสุด**
+3. ห้ามบันทึก API Keys, Passwords, Tokens หรือ Private Keys ลงในไฟล์ที่ซิงค์ขึ้น GitHub เด็ดขาด (หากจำเป็นให้เก็บเฉพาะใน `_local/` ซึ่งอยู่ใน `.gitignore`)
+
+## 2. โครงสร้างความจำ (Hot / Cold Memory Split)
+- **Hot Memory (`active/`):**
+  - `active/current-focus.md`: ตั๋วส่งไม้ต่อล่าสุด (**ห้ามเกิน 60 บรรทัด**) อ่านเร็วเพื่อรู้ทันทีว่าเครื่องล่าสุดทำอะไรค้างไว้
+  - `active/projects/<project>.md`: สถานะละเอียดแยกรายโปรเจกต์
+- **Dashboard & Mobile Inbox:**
+  - `00-Dashboard.md`: หน้าสรุปรวมทุกโปรเจกต์สำหรับเปิดอ่านบน Obsidian มือถือ
+  - `00-Inbox.md`: ไอเดียด่วนที่จดจากมือถือ (ย่อยด้วย `brain-ingest`)
+- **Cold Memory (`wiki/`):**
+  - หมวดหมู่ที่ตั้งค่าไว้: {{WIKI_FOLDERS_LIST}}
+  - `index.md`: สารบัญแผนที่ความรู้ทั้งหมดในสมอง
+  - `log.md`: บันทึกเหตุการณ์แบบต่อท้ายเรียงตามเวลา (`- YYYY-MM-DD HH:mm | <machineName> [<agent>] | <project> | <สรุปสั้นๆ>`)
+- **Custom Layer (`_custom/`):**
+  - `_custom/skills/`: Skill เฉพาะตัวของเจ้าของสมอง (ห้ามลบทับตอนอัปเดต)
+
+## 3. สไตล์และโทนการจดบันทึก
+- {{NOTE_TONE_RULE}}
+- ใช้รูปแบบ Markdown มาตรฐาน + `[[wikilinks]]` ที่เปิดอ่านใน Obsidian ได้สวยงามทั้งบนคอมและมือถือ
+
+{{CODE_GIT_GUARD_SECTION}}
+
+## 4. โหมดการใช้งาน Obsidian บนคอมพิวเตอร์
+- {{OBSIDIAN_MODE_NOTE}}

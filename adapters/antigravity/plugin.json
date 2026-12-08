@@ -1,0 +1,13 @@
+{
+  "name": "second-brain",
+  "displayName": "Second Brain",
+  "version": "0.1.0",
+  "description": "Multi-device AI Second Brain (Antigravity, Claude Code, Codex CLI) with Git sync, Obsidian Mobile support, and layered user customization.",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/<your-username>/second-brain-kit",
+  "suggestedPrompts": [
+    "resume",
+    "handoff",
+    "customize brain"
+  ]
+}
