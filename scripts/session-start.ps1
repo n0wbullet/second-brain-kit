@@ -188,7 +188,7 @@ if ($KitUpdateAvailable) {
 $LastLog = "-"
 $LogPath = Join-Path $VaultPath "log.md"
 if (Test-Path -LiteralPath $LogPath) {
-    $lines = (Read-Utf8Text $LogPath) -split "`r?`n" | Where-Object { $_ -match "^-\s+\d{4}-\d{2}-\d{2}" }
+    $lines = @((Read-Utf8Text $LogPath) -split "`r?`n" | Where-Object { $_ -match "^-\s+\d{4}-\d{2}-\d{2}" })
     if ($lines -and $lines.Count -gt 0) {
         $LastLog = ($lines[-1] -replace "^-\s+", "").Trim()
         if ($LastLog.Length -gt 80) {
